@@ -1,10 +1,12 @@
 #include <stdio.h>
-#include <string.h>
 
 int main() {
   char str[] = "Hello, World!";
-  int len = strlen(str);
-  printf("%s\n", str);
-  printf("length : %d\n", len);
+  int i = 0;
+  for (i = 0; str[i] != '\0'; i++) {
+    printf("%c", str[i]);
+  }
+  printf("\n");
+  printf("length : %d\n", i + 1);
   return 0;
 }
